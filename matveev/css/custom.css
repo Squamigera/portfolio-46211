@@ -1,0 +1,68 @@
+/* Доработка шаблона Scrolling Nav: тёмное оформление */
+:root {
+  --bg: #17102b; --panel: #221940; --text: #ece8f7; --muted: #b9b0d6;
+  --accent: #4fe0b0; --on-accent: #17102b; --line: #655a8c; --field: #17102b; --bad: #ff9d9d; --radius: 8px;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 60px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+img { max-width: 100%; height: auto; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* Форма */
+form label { display: block; font-weight: 700; margin-bottom: 6px; }
+form input, form textarea {
+  width: 100%; padding: 12px 14px; font: inherit; color: inherit;
+  background: var(--field); border: 1px solid var(--line); border-radius: var(--radius);
+}
+form [aria-invalid="true"] { border-color: var(--bad); }
+.err { min-height: 24px; margin: 4px 0 8px; font-size: 15px; color: var(--bad); }
+.done { margin: 12px 0 0; min-height: 24px; }
+
+/* Подвал */
+.foot { display: flex; flex-wrap: wrap; gap: 16px 48px; justify-content: space-between; align-items: center; }
+.foot p { margin: 0; }
+.foot a { color: inherit; display: inline-block; padding: 4px 0; }
+.social { display: flex; gap: 12px; }
+.social a { width: 48px; height: 48px; padding: 0; display: grid; place-items: center; border: 1px solid currentColor; border-radius: 50%; }
+.social a:hover { background: var(--accent); color: var(--on-accent); }
+
+body { background: var(--bg); color: var(--text); font: 18px/1.6 "Segoe UI", Roboto, Arial, sans-serif; }
+#mainNav { background: var(--bg); border-bottom: 1px solid var(--panel); }
+.navbar-brand { font-family: Consolas, "Courier New", monospace; font-weight: 700; }
+.navbar-brand span { color: var(--accent); }
+#mainNav .nav-link { color: var(--text); padding: 10px 14px; }
+#mainNav .nav-link:hover, #mainNav .nav-link.active { color: var(--accent); }
+h1 { font-size: clamp(36px, 6vw, 60px); font-weight: 800; line-height: 1.1; text-wrap: balance; }
+h2 { font-size: clamp(28px, 4vw, 38px); font-weight: 800; margin-bottom: 24px; }
+section { padding: 72px 0; }
+.hero { padding: 140px 0 80px; }
+.hero-grid, .about-grid, .contact-grid { display: grid; gap: 40px; }
+.path { font-family: Consolas, "Courier New", monospace; font-size: 16px; color: var(--accent); }
+.lead { font-size: 21px; max-width: 34ch; margin-bottom: 28px; }
+.portrait { width: min(100%, 420px); aspect-ratio: 1; object-fit: cover; border-radius: 24px; justify-self: center; }
+.btn-main {
+  display: inline-block; padding: 13px 26px; border: 0; border-radius: var(--radius);
+  background: var(--accent); color: var(--on-accent); font-weight: 700; text-decoration: none;
+}
+.btn-main:hover { background: #7ff0ca; color: var(--on-accent); }
+#about, #contact { background: var(--panel); }
+.facts { margin: 0; font-family: Consolas, "Courier New", monospace; font-size: 17px; }
+.facts dt { color: var(--accent); font-weight: 400; }
+.facts dd { margin: 0 0 14px; }
+
+/* Галерея: одна колонка на телефоне, две на широком экране */
+.gallery { display: grid; gap: 28px; }
+.card-work { margin: 0; background: var(--panel); border-radius: 12px; overflow: hidden; }
+.card-work img { display: block; width: 100%; }
+.card-work figcaption { padding: 16px 20px 20px; }
+.card-work span { display: block; color: var(--muted); font-size: 16px; }
+.big a { color: var(--accent); font-size: 21px; overflow-wrap: anywhere; }
+.footer-dark { padding: 32px 0; }
+
+@media (min-width: 768px) {
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+  .about-grid { grid-template-columns: 3fr 2fr; gap: 64px; }
+  .contact-grid { grid-template-columns: 1fr 1fr; gap: 64px; }
+}
+@media (min-width: 992px) { .hero-grid { grid-template-columns: 1fr 420px; align-items: center; } }

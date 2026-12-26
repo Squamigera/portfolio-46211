@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Портфолио Никиты Матвеева, студента ГУАП: учебные работы, навыки и контакты.">
+  <meta name="theme-color" content="#17102B">
+  <title>Никита Матвеев — начинающий программист</title>
+  <link rel="icon" type="image/svg+xml" href="img/icon.svg">
+  <!-- Стили шаблона Start Bootstrap (вместе с Bootstrap) -->
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Мои стили -->
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body id="home">
+  <!-- Меню -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav" aria-label="Главное меню">
+    <div class="container">
+      <a class="navbar-brand" href="#home">matveev<span>.py</span></a>
+      <button class="navbar-toggler" type="button" aria-controls="menu" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Обо мне</a></li>
+          <li class="nav-item"><a class="nav-link" href="#works">Портфолио</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Контакты</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="path">~/guap/4621z $ python hello.py</p>
+        <h1>Привет, я Никита Матвеев</h1>
+        <p class="lead">Учусь в ГУАП и начинаю путь в программировании. Здесь собраны мои учебные работы.</p>
+        <a class="btn-main" href="#works">Посмотреть работы</a>
+      </div>
+      <img class="portrait" src="img/photo.jpg" width="420" height="420" alt="Никита Матвеев">
+    </div>
+  </header>
+  <main>
+    <section id="about">
+      <div class="container about-grid">
+        <div>
+          <h2>Обо мне</h2>
+          <p>Меня зовут Никита Матвеев, я студент группы 4621з Санкт-Петербургского государственного университета аэрокосмического приборостроения. Больше всего мне интересен Python: на нём я пишу учебные программы и учусь разбивать большую задачу на небольшие понятные шаги.</p>
+          <p>В этом семестре я работал с электронными таблицами, готовил доклад о нейроинтерфейсах и придумывал, как сделать сайт университета удобнее. Мне важно, чтобы результатом было легко пользоваться, поэтому этот сайт я проверил и на компьютере, и на экране телефона.</p>
+        </div>
+        <dl class="facts">
+          <dt>Язык</dt><dd>Python</dd>
+          <dt>Веб</dt><dd>HTML, CSS, основы JavaScript</dd>
+          <dt>Данные</dt><dd>Формулы и диаграммы в Excel</dd>
+          <dt>Город</dt><dd>Санкт-Петербург</dd>
+        </dl>
+      </div>
+    </section>
+    <section id="works">
+      <div class="container">
+        <h2>Портфолио</h2>
+        <div class="gallery">
+        <figure class="card-work">
+          <a href="img/m1.webp" aria-label="Открыть крупно: Доклад о нейроинтерфейсах">
+            <img src="img/m1.webp" srcset="img/m1-480.webp 480w, img/m1.webp 1000w"
+                 sizes="(max-width: 575px) 92vw, 45vw" width="1000" height="750" loading="lazy" alt="Титульный слайд презентации «Нейроинтерфейсы и BCI»">
+          </a>
+          <figcaption><b>Доклад о нейроинтерфейсах</b><span>Презентация из 7 слайдов о технологии BCI</span></figcaption>
+        </figure>
+        <figure class="card-work">
+          <a href="img/m4.webp" aria-label="Открыть крупно: Данные на слайде">
+            <img src="img/m4.webp" srcset="img/m4-480.webp 480w, img/m4.webp 1000w"
+                 sizes="(max-width: 575px) 92vw, 45vw" width="1000" height="750" loading="lazy" alt="Слайд с диаграммой скорости ввода текста">
+          </a>
+          <figcaption><b>Данные на слайде</b><span>Сравнение скорости ввода текста силой мысли</span></figcaption>
+        </figure>
+        <figure class="card-work">
+          <a href="img/m5.webp" aria-label="Открыть крупно: Диаграмма в Excel">
+            <img src="img/m5.webp" srcset="img/m5-480.webp 480w, img/m5.webp 1000w"
+                 sizes="(max-width: 575px) 92vw, 45vw" width="1000" height="750" loading="lazy" alt="Гистограмма среднего балла по предметам">
+          </a>
+          <figcaption><b>Диаграмма в Excel</b><span>Средний балл по четырём предметам</span></figcaption>
+        </figure>
+        <figure class="card-work">
+          <a href="img/m6.webp" aria-label="Открыть крупно: Идеи для сайта ГУАП">
+            <img src="img/m6.webp" srcset="img/m6-480.webp 480w, img/m6.webp 1000w"
+                 sizes="(max-width: 575px) 92vw, 45vw" width="1000" height="750" loading="lazy" alt="Схемы экранов для сайта ГУАП">
+          </a>
+          <figcaption><b>Идеи для сайта ГУАП</b><span>Панель быстрого доступа и тёмная тема</span></figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Контакты</h2>
+          <p>Есть вопрос по моим работам или идея для совместного учебного проекта? Напишите мне.</p>
+          <p class="big"><a href="tel:+79991234567">+7 999 123-45-67</a></p>
+          <p class="big"><a href="mailto:nikita.matveev@example.com">nikita.matveev@example.com</a></p>
+        </div>
+        <div>
+          <form id="feedback" novalidate>
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err">
+            <p class="err" id="name-err" role="alert"></p>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err">
+            <p class="err" id="email-err" role="alert"></p>
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="5" required aria-describedby="message-err"></textarea>
+            <p class="err" id="message-err" role="alert"></p>
+            <button type="submit" class="btn-main">Отправить</button>
+            <p class="done" id="done" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer-dark">
+    <div class="container foot">
+      <p>&copy; 2026 Никита Матвеев</p>
+      <p><a href="tel:+79991234567">+7 999 123-45-67</a><br><a href="mailto:nikita.matveev@example.com">nikita.matveev@example.com</a></p>
+      <p class="social">
+        <a href="https://vk.com/guap_ru" target="_blank" rel="noopener" aria-label="ГУАП ВКонтакте" title="ГУАП ВКонтакте"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12.8 17.6C6.9 17.6 3.3 13.5 3.2 6.8h3c.1 4.9 2.3 7 4 7.4V6.8h2.8V11c1.7-.2 3.5-2.1 4.1-4.2h2.8c-.5 2.6-2.4 4.5-3.8 5.3 1.4.6 3.5 2.3 4.3 5.5h-3.1c-.6-2-2.2-3.5-4.3-3.7v3.7z"/></svg></a>
+        <a href="https://t.me/new_guap" target="_blank" rel="noopener" aria-label="ГУАП в Telegram" title="ГУАП в Telegram"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M21.7 3.6 18.6 19c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.9 8.900-8c.4-.3-.1-.5-.6-.2L6.500 12.800 1.800 11.300c-1-.3-1-1 .2-1.500L20.300 2.500c.8-.3 1.600.2 1.400 1.100z"/></svg></a>
+      </p>
+    </div>
+  </footer>
+  <script src="js/scripts.js"></script>
+</body>
+</html>
